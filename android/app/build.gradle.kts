@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.sheet_sift"
+        applicationId = "com.aadhavanshejay.sheetsift"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -36,6 +36,20 @@ android {
             signingConfig = signingConfigs.getByName("debug")
         }
     }
+//    applicationVariants.all {
+//        val variant = this
+//
+//        if (variant.buildType.name == "release") {
+//            outputs.all {
+//                val output = this as
+//                        com.android.build.gradle.internal.api.BaseVariantOutputImpl
+//
+//                output.outputFileName =
+//                    "SheetSift-v${variant.versionName}.apk"
+//            }
+//        }
+//    }
+
 }
 
 kotlin {
