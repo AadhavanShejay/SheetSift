@@ -27,15 +27,15 @@ Instead of manually searching through large spreadsheets, SheetSift helps you or
 
 ## Download
 
-**Download the latest Android version:**
+**Latest Version: v1.0.0**
 
-[Download SheetSift APK](https://github.com/AadhavanShejay/SheetSift/releases/latest)
+[⬇️ Download SheetSift APK for Android](https://github.com/AadhavanShejay/SheetSift/releases/latest/download/SheetSift-v1.0.0.apk)
 
-> The download will be available once the first GitHub Release containing the APK has been published.
+[View All Releases](https://github.com/AadhavanShejay/SheetSift/releases)
 
 ## Installation
 
-1. Download the latest SheetSift APK from the Releases page.
+1. Download the latest SheetSift APK.
 2. Open the downloaded APK on your Android device.
 3. Allow installation from this source if Android requests permission.
 4. Complete the installation.
